@@ -34,6 +34,6 @@
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-deploy.groovy](https://github.com/Telefonica/Evolved5g-GmiAeroNetApp/blob/f9c63e3635201f18e8fa1c881a416a51e87a1b55/pac/Jenkins-deploy.groovy#L13-L13)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-GmiAeroNetApp/commit/f9c63e3635201f18e8fa1c881a416a51e87a1b55)|Alejandro Molina Sanchez|2022-09-19 10:54|
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-destroy.groovy](https://github.com/Telefonica/Evolved5g-GmiAeroNetApp/blob/f9c63e3635201f18e8fa1c881a416a51e87a1b55/pac/Jenkins-destroy.groovy#L13-L13)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-GmiAeroNetApp/commit/f9c63e3635201f18e8fa1c881a416a51e87a1b55)|Alejandro Molina Sanchez|2022-09-19 10:54|
 ***
-Date: 2023-06-01
+Date: 2023-06-05
 
 
